@@ -23,6 +23,9 @@
       </screenshot>
     </screenshots>
     <releases>
+      <release version="2.1.1" date="2026-12-11">
+        <url>https://github.com/jerryuhoo/Fire/releases/tag/v2.1.1</url>
+      </release>
       <release version="2.1.0" date="2026-11-15">
         <url>https://github.com/jerryuhoo/Fire/releases/tag/v2.1.0</url>
       </release>

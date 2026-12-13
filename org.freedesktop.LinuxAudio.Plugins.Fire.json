@@ -41,8 +41,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/jerryuhoo/Fire.git",
-                    "tag": "v2.1.0",
-                    "commit": "c9db0466521158ee033e150399bc5c99217a9ff1"
+                    "tag": "v2.1.1",
+                    "commit": "63d53552d51ad25fa1c590b6f601bad697a5842e"
                 },
                 {
                     "type": "file",
